@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1796629859;success|s:32:"Data siswa berhasil ditambahkan.";__ci_vars|a:3:{s:7:"success";s:3:"old";s:13:"_ci_old_input";s:3:"new";s:6:"errors";s:3:"new";}_ci_old_input|a:2:{s:3:"get";a:0:{}s:4:"post";a:4:{s:3:"nis";s:7:"2026099";s:4:"nama";s:3:"Dup";s:13:"jenis_kelamin";s:1:"P";s:5:"kelas";s:5:"12 D4";}}errors|a:1:{s:3:"nis";s:20:"NIS sudah terdaftar.";}
