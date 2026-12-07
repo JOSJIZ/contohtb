@@ -24,7 +24,6 @@
     <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
       <a href="<?= site_url('siswa') ?>" class="text-lg font-bold">Contoh<span class="text-accent">TB</span></a>
       <div class="flex gap-1 text-sm">
-        <a href="<?= site_url('/') ?>" class="rounded-lg px-3 py-2 text-white/70 hover:bg-white/10">Portofolio</a>
         <a href="<?= site_url('siswa') ?>" class="rounded-lg bg-white/10 px-3 py-2 text-white">Data Siswa</a>
       </div>
     </nav>

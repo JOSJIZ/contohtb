@@ -3,7 +3,7 @@
 use CodeIgniter\Router\RouteCollection;
 
 /** @var RouteCollection $routes */
-$routes->get('/', 'Home::index');
+$routes->get('/', 'Siswa::index');
 
 $routes->group('siswa', static function ($routes) {
     $routes->get('/', 'Siswa::index');
